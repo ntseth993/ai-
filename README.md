@@ -1,36 +1,141 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+﻿#  AI Hub - Free AI Tools Platform
+
+An all-in-one platform giving users access to 12+ AI tools (Claude, Gemini, ChatGPT, Grok, and more) after creating a free account.
+
+## Features
+
+ **12+ AI Tools Integrated**
+- Claude AI
+- Google Gemini
+- Grok (xAI)
+- ChatGPT (OpenAI)
+- Microsoft Copilot
+- Perplexity AI
+- Midjourney (Pro)
+- DALL-E 3 (Pro)
+- Stable Diffusion
+- Eleven Labs (Pro)
+- Runway (Premium)
+- LLaMA
+
+ **Subscription Tiers**
+- **Free**: Access to 8 AI tools
+- **Pro**: Access to 11 AI tools
+- **Premium**: Access to all 12 AI tools
+
+ **User Authentication**
+- Secure signup/login
+- User dashboard
+- Subscription management
+
+ **Dashboard**
+- Browse all available tools
+- Search and filter by category
+- View tool details and features
+- One-click access to any AI tool
+
+## Tech Stack
+
+- **Frontend**: Next.js 15 with React
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Package Manager**: npm
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+- Node.js 18+
+- npm or yarn
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Installation
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. **Clone or navigate to the project**
+   `ash
+   cd ai-free-to-all
+   `
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+2. **Install dependencies**
+   `ash
+   npm install
+   `
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. **Run the development server**
+   `ash
+   npm run dev
+   `
 
-## Learn More
+4. **Open your browser**
+   - Visit http://localhost:3000
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`
+src/
+ app/
+    page.tsx                 # Home page
+    auth/
+       signup/page.tsx      # Sign up page
+       login/page.tsx       # Login page
+    dashboard/
+        page.tsx             # Main dashboard
+        tools/[id]/page.tsx  # Individual tool page
+ components/                  # Reusable React components
+ lib/
+    mockDatabase.ts          # Mock data and user functions
+ types/
+     index.ts                 # TypeScript type definitions
+`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Features in Development
 
-## Deploy on Vercel
+- API integrations with actual AI providers
+- Real API key management
+- Payment processing for upgrades
+- User profile settings
+- Usage statistics and analytics
+- Tool history and favorites
+- Team collaboration features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Authentication Flow
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. User signs up with email and password
+2. Account created with FREE tier
+3. User can immediately access free AI tools
+4. Upgrade available to unlock Pro and Premium features
+
+## Available Routes
+
+- / - Home page
+- /auth/signup - User registration
+- /auth/login - User login
+- /dashboard - Main dashboard with all tools
+- /dashboard/tools/:id - Individual tool detail page
+
+## Future Enhancements
+
+- [ ] Real database (MongoDB/PostgreSQL)
+- [ ] OAuth2 authentication
+- [ ] Direct API integrations
+- [ ] Usage rate limiting per tier
+- [ ] User profile and settings
+- [ ] Payment gateway integration
+- [ ] Team/organization support
+- [ ] API key management for each tool
+- [ ] Chat history and bookmarks
+- [ ] Advanced analytics
+
+## Contributing
+
+Feel free to submit issues and enhancement requests!
+
+## License
+
+MIT License - feel free to use this project for any purpose
+
+## Support
+
+For support, email support@aihub.local or open an issue in the repository.
+
+---
+
+**Note**: This is a demo/MVP application. Real AI integrations and API keys will need to be implemented based on each provider's documentation.
